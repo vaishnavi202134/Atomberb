@@ -325,9 +325,9 @@ Contributions are welcome.
 
 # 👨‍💻 Developer
 
-<b>Sumit Kumar</b>  
-B.Tech ECE (IIOT)  
-NIT Kurukshetra  
+<b>Vaishnavi Palla</b>  
+B.Tech CSE (AIML)  
+ACET Surampalem  
 MERN Stack Developer
 
 ---
